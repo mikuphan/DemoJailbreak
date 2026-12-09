@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>iOS Web Utility - UI Simulation</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <div class="card">
+      <div class="badge">UI SIMULATION / DEMO</div>
+      <h1>WebJailbreak <span class="version">v18.2</span></h1>
+      <p class="subtitle">Trình mô phỏng giao diện khai thác trên nền web</p>
+
+      <div class="device-box">
+        <span class="label">Trình duyệt / Thiết bị phát hiện:</span>
+        <code id="device-info">Đang kiểm tra thông tin...</code>
+      </div>
+
+      <div class="progress-wrapper">
+        <div class="progress-header">
+          <span id="status-text">Sẵn sàng</span>
+          <span id="percent-text">0%</span>
+        </div>
+        <div class="progress-bar">
+          <div id="progress-fill" class="progress-fill"></div>
+        </div>
+      </div>
+
+      <div id="console-log" class="console-log">
+        <div class="log-line muted">&gt; Nhấn "Bắt đầu" để chạy quy trình mô phỏng...</div>
+      </div>
+
+      <button id="action-btn" class="btn-primary">Bắt đầu</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
